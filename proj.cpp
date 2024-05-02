@@ -85,6 +85,8 @@ int main()
                     }
                     }
                 }
+                else
+                    cout << "You have no old account" << endl;
 
             break;
         }
